@@ -1,0 +1,11 @@
+C:\Users\aliss\Desktop\Docentes\Prof.Arci\Guia7\Guia7\bin\Debug\Guia7.exe.config
+C:\Users\aliss\Desktop\Docentes\Prof.Arci\Guia7\Guia7\bin\Debug\Guia7.exe
+C:\Users\aliss\Desktop\Docentes\Prof.Arci\Guia7\Guia7\bin\Debug\Guia7.pdb
+C:\Users\aliss\Desktop\Docentes\Prof.Arci\Guia7\Guia7\obj\Debug\Guia7.csproj.AssemblyReference.cache
+C:\Users\aliss\Desktop\Docentes\Prof.Arci\Guia7\Guia7\obj\Debug\Guia7.Form1.resources
+C:\Users\aliss\Desktop\Docentes\Prof.Arci\Guia7\Guia7\obj\Debug\Guia7.Form2.resources
+C:\Users\aliss\Desktop\Docentes\Prof.Arci\Guia7\Guia7\obj\Debug\Guia7.Properties.Resources.resources
+C:\Users\aliss\Desktop\Docentes\Prof.Arci\Guia7\Guia7\obj\Debug\Guia7.csproj.GenerateResource.cache
+C:\Users\aliss\Desktop\Docentes\Prof.Arci\Guia7\Guia7\obj\Debug\Guia7.csproj.CoreCompileInputs.cache
+C:\Users\aliss\Desktop\Docentes\Prof.Arci\Guia7\Guia7\obj\Debug\Guia7.exe
+C:\Users\aliss\Desktop\Docentes\Prof.Arci\Guia7\Guia7\obj\Debug\Guia7.pdb

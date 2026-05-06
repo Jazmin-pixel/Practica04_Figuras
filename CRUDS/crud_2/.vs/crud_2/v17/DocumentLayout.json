@@ -1,0 +1,190 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\aliss\\Desktop\\Docentes\\Prof.Arci\\Practica_04\\crud_2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8DBD2DC8-BD58-414B-8129-EC435AC52B32}|crud_2.csproj|C:\\Users\\aliss\\Desktop\\Docentes\\Prof.Arci\\Practica_04\\crud_2\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DBD2DC8-BD58-414B-8129-EC435AC52B32}|crud_2.csproj|solutionrelative:conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DBD2DC8-BD58-414B-8129-EC435AC52B32}|crud_2.csproj|c:\\users\\aliss\\desktop\\docentes\\prof.arci\\practica_04\\crud_2\\materia2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DBD2DC8-BD58-414B-8129-EC435AC52B32}|crud_2.csproj|solutionrelative:materia2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DBD2DC8-BD58-414B-8129-EC435AC52B32}|crud_2.csproj|C:\\Users\\aliss\\Desktop\\Docentes\\Prof.Arci\\Practica_04\\crud_2\\materia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DBD2DC8-BD58-414B-8129-EC435AC52B32}|crud_2.csproj|solutionrelative:materia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DBD2DC8-BD58-414B-8129-EC435AC52B32}|crud_2.csproj|C:\\Users\\aliss\\Desktop\\Docentes\\Prof.Arci\\Practica_04\\crud_2\\alumno2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DBD2DC8-BD58-414B-8129-EC435AC52B32}|crud_2.csproj|solutionrelative:alumno2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DBD2DC8-BD58-414B-8129-EC435AC52B32}|crud_2.csproj|C:\\Users\\aliss\\Desktop\\Docentes\\Prof.Arci\\Practica_04\\crud_2\\alumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DBD2DC8-BD58-414B-8129-EC435AC52B32}|crud_2.csproj|solutionrelative:alumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DBD2DC8-BD58-414B-8129-EC435AC52B32}|crud_2.csproj|C:\\Users\\aliss\\Desktop\\Docentes\\Prof.Arci\\Practica_04\\crud_2\\materia2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8DBD2DC8-BD58-414B-8129-EC435AC52B32}|crud_2.csproj|solutionrelative:materia2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DBD2DC8-BD58-414B-8129-EC435AC52B32}|crud_2.csproj|C:\\Users\\aliss\\Desktop\\Docentes\\Prof.Arci\\Practica_04\\crud_2\\materia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8DBD2DC8-BD58-414B-8129-EC435AC52B32}|crud_2.csproj|solutionrelative:materia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DBD2DC8-BD58-414B-8129-EC435AC52B32}|crud_2.csproj|C:\\Users\\aliss\\Desktop\\Docentes\\Prof.Arci\\Practica_04\\crud_2\\alumno2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8DBD2DC8-BD58-414B-8129-EC435AC52B32}|crud_2.csproj|solutionrelative:alumno2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DBD2DC8-BD58-414B-8129-EC435AC52B32}|crud_2.csproj|C:\\Users\\aliss\\Desktop\\Docentes\\Prof.Arci\\Practica_04\\crud_2\\alumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8DBD2DC8-BD58-414B-8129-EC435AC52B32}|crud_2.csproj|solutionrelative:alumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DBD2DC8-BD58-414B-8129-EC435AC52B32}|crud_2.csproj|C:\\Users\\aliss\\Desktop\\Docentes\\Prof.Arci\\Practica_04\\crud_2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DBD2DC8-BD58-414B-8129-EC435AC52B32}|crud_2.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Materia2.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\aliss\\Desktop\\Docentes\\Prof.Arci\\Practica_04\\crud_2\\Materia2.cs",
+              "RelativeDocumentMoniker": "Materia2.cs",
+              "ToolTip": "C:\\Users\\aliss\\Desktop\\Docentes\\Prof.Arci\\Practica_04\\crud_2\\Materia2.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Materia2.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T23:56:02.728Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Alumno.cs",
+              "DocumentMoniker": "C:\\Users\\aliss\\Desktop\\Docentes\\Prof.Arci\\Practica_04\\crud_2\\Alumno.cs",
+              "RelativeDocumentMoniker": "Alumno.cs",
+              "ToolTip": "C:\\Users\\aliss\\Desktop\\Docentes\\Prof.Arci\\Practica_04\\crud_2\\Alumno.cs",
+              "RelativeToolTip": "Alumno.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAwwE0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T01:17:37.305Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Alumno2.cs",
+              "DocumentMoniker": "C:\\Users\\aliss\\Desktop\\Docentes\\Prof.Arci\\Practica_04\\crud_2\\Alumno2.cs",
+              "RelativeDocumentMoniker": "Alumno2.cs",
+              "ToolTip": "C:\\Users\\aliss\\Desktop\\Docentes\\Prof.Arci\\Practica_04\\crud_2\\Alumno2.cs",
+              "RelativeToolTip": "Alumno2.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAEwGUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T01:46:39.479Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Materia.cs",
+              "DocumentMoniker": "C:\\Users\\aliss\\Desktop\\Docentes\\Prof.Arci\\Practica_04\\crud_2\\Materia.cs",
+              "RelativeDocumentMoniker": "Materia.cs",
+              "ToolTip": "C:\\Users\\aliss\\Desktop\\Docentes\\Prof.Arci\\Practica_04\\crud_2\\Materia.cs",
+              "RelativeToolTip": "Materia.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAQwEoAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T02:04:28.064Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Materia2.cs",
+              "DocumentMoniker": "C:\\Users\\aliss\\Desktop\\Docentes\\Prof.Arci\\Practica_04\\crud_2\\Materia2.cs",
+              "RelativeDocumentMoniker": "Materia2.cs",
+              "ToolTip": "C:\\Users\\aliss\\Desktop\\Docentes\\Prof.Arci\\Practica_04\\crud_2\\Materia2.cs",
+              "RelativeToolTip": "Materia2.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAwwGEAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T02:04:51.853Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "conexion.cs",
+              "DocumentMoniker": "C:\\Users\\aliss\\Desktop\\Docentes\\Prof.Arci\\Practica_04\\crud_2\\conexion.cs",
+              "RelativeDocumentMoniker": "conexion.cs",
+              "ToolTip": "C:\\Users\\aliss\\Desktop\\Docentes\\Prof.Arci\\Practica_04\\crud_2\\conexion.cs",
+              "RelativeToolTip": "conexion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T01:05:58.095Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Materia.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\aliss\\Desktop\\Docentes\\Prof.Arci\\Practica_04\\crud_2\\Materia.cs",
+              "RelativeDocumentMoniker": "Materia.cs",
+              "ToolTip": "C:\\Users\\aliss\\Desktop\\Docentes\\Prof.Arci\\Practica_04\\crud_2\\Materia.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Materia.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T23:47:18.363Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Alumno2.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\aliss\\Desktop\\Docentes\\Prof.Arci\\Practica_04\\crud_2\\Alumno2.cs",
+              "RelativeDocumentMoniker": "Alumno2.cs",
+              "ToolTip": "C:\\Users\\aliss\\Desktop\\Docentes\\Prof.Arci\\Practica_04\\crud_2\\Alumno2.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Alumno2.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T23:41:40.354Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Alumno.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\aliss\\Desktop\\Docentes\\Prof.Arci\\Practica_04\\crud_2\\Alumno.cs",
+              "RelativeDocumentMoniker": "Alumno.cs",
+              "ToolTip": "C:\\Users\\aliss\\Desktop\\Docentes\\Prof.Arci\\Practica_04\\crud_2\\Alumno.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Alumno.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T00:00:27.719Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\aliss\\Desktop\\Docentes\\Prof.Arci\\Practica_04\\crud_2\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\aliss\\Desktop\\Docentes\\Prof.Arci\\Practica_04\\crud_2\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T01:15:25.902Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

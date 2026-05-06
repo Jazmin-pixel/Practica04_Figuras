@@ -1,0 +1,27 @@
+C:\Users\MINEDUCYT\Desktop\3°DSA\PROF.ARCIDES\Practica 4\crud_2\bin\Debug\crud_2.exe
+C:\Users\MINEDUCYT\Desktop\3°DSA\PROF.ARCIDES\Practica 4\crud_2\bin\Debug\crud_2.exe.config
+C:\Users\MINEDUCYT\Desktop\3°DSA\PROF.ARCIDES\Practica 4\crud_2\bin\Debug\crud_2.pdb
+C:\Users\MINEDUCYT\Desktop\3°DSA\PROF.ARCIDES\Practica 4\crud_2\obj\Debug\crud_2.csproj.AssemblyReference.cache
+C:\Users\MINEDUCYT\Desktop\3°DSA\PROF.ARCIDES\Practica 4\crud_2\obj\Debug\crud_2.Alumno.resources
+C:\Users\MINEDUCYT\Desktop\3°DSA\PROF.ARCIDES\Practica 4\crud_2\obj\Debug\crud_2.Modificar2.resources
+C:\Users\MINEDUCYT\Desktop\3°DSA\PROF.ARCIDES\Practica 4\crud_2\obj\Debug\crud_2.Materia.resources
+C:\Users\MINEDUCYT\Desktop\3°DSA\PROF.ARCIDES\Practica 4\crud_2\obj\Debug\crud_2.Materia2.resources
+C:\Users\MINEDUCYT\Desktop\3°DSA\PROF.ARCIDES\Practica 4\crud_2\obj\Debug\crud_2.Properties.Resources.resources
+C:\Users\MINEDUCYT\Desktop\3°DSA\PROF.ARCIDES\Practica 4\crud_2\obj\Debug\crud_2.csproj.GenerateResource.cache
+C:\Users\MINEDUCYT\Desktop\3°DSA\PROF.ARCIDES\Practica 4\crud_2\obj\Debug\crud_2.csproj.CoreCompileInputs.cache
+C:\Users\MINEDUCYT\Desktop\3°DSA\PROF.ARCIDES\Practica 4\crud_2\obj\Debug\crud_2.exe
+C:\Users\MINEDUCYT\Desktop\3°DSA\PROF.ARCIDES\Practica 4\crud_2\obj\Debug\crud_2.pdb
+C:\Users\aliss\Desktop\Docentes\Prof.Arci\Practica_04\crud_2\bin\Debug\crud_2.exe.config
+C:\Users\aliss\Desktop\Docentes\Prof.Arci\Practica_04\crud_2\bin\Debug\crud_2.exe
+C:\Users\aliss\Desktop\Docentes\Prof.Arci\Practica_04\crud_2\bin\Debug\crud_2.pdb
+C:\Users\aliss\Desktop\Docentes\Prof.Arci\Practica_04\crud_2\obj\Debug\crud_2.csproj.AssemblyReference.cache
+C:\Users\aliss\Desktop\Docentes\Prof.Arci\Practica_04\crud_2\obj\Debug\crud_2.exe.config
+C:\Users\aliss\Desktop\Docentes\Prof.Arci\Practica_04\crud_2\obj\Debug\crud_2.Alumno.resources
+C:\Users\aliss\Desktop\Docentes\Prof.Arci\Practica_04\crud_2\obj\Debug\crud_2.Modificar2.resources
+C:\Users\aliss\Desktop\Docentes\Prof.Arci\Practica_04\crud_2\obj\Debug\crud_2.Materia.resources
+C:\Users\aliss\Desktop\Docentes\Prof.Arci\Practica_04\crud_2\obj\Debug\crud_2.Materia2.resources
+C:\Users\aliss\Desktop\Docentes\Prof.Arci\Practica_04\crud_2\obj\Debug\crud_2.Properties.Resources.resources
+C:\Users\aliss\Desktop\Docentes\Prof.Arci\Practica_04\crud_2\obj\Debug\crud_2.csproj.GenerateResource.cache
+C:\Users\aliss\Desktop\Docentes\Prof.Arci\Practica_04\crud_2\obj\Debug\crud_2.csproj.CoreCompileInputs.cache
+C:\Users\aliss\Desktop\Docentes\Prof.Arci\Practica_04\crud_2\obj\Debug\crud_2.exe
+C:\Users\aliss\Desktop\Docentes\Prof.Arci\Practica_04\crud_2\obj\Debug\crud_2.pdb
